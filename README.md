@@ -8,6 +8,7 @@ Aplicación web progresiva para seguimiento de estudiantes. Funciona en computad
 - Importación de listas `.xlsx`, `.xls` y `.csv`.
 - Directorio y expediente individual.
 - Asistencia por fecha: presente, ausente, justificada y retardo.
+- Corrección individual y eliminación completa de la asistencia de una fecha.
 - Actividades, proyectos, ponderaciones y captura de calificaciones.
 - Puntos extra con motivo.
 - Observaciones académicas, de conducta, reconocimientos y acuerdos.
@@ -16,6 +17,7 @@ Aplicación web progresiva para seguimiento de estudiantes. Funciona en computad
 - Derecho a extraordinario: mínimo 60% de asistencia y 60% de evidencias entregadas.
 - Exportación de calificaciones en CSV.
 - Respaldo y restauración de todos los datos en JSON.
+- Vaciado seguro de datos y eliminación de grupos mediante confirmación.
 - Diseño adaptable e instalable como PWA.
 
 ## Probar en la computadora
